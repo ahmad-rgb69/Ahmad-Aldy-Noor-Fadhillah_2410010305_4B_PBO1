@@ -35,15 +35,15 @@ public class LaguDetail extends Lagu {
         
         switch (kodeArtis.toUpperCase()){
             case "PRTR":
-                return "Electronic / Synth-Pop (Porter Robinson)";
+                return "Electronic / Synth-Pop";
             case "YRSK" :
-                return "J-Pop / J-Rock (Yorushika)";
+                return "J-Pop / J-Rock";
             case "MIKU" :
-                return "Vocaloid (Hatsune Miku)";
+                return "Vocaloid";
             case "VLLY" :
-                return "Acoustic Cover (Vally.Exe)";
+                return "Acoustic Cover";
             default :
-                return "Unknown Genre (Unknows Artist)";
+                return "Unknown Genre";
         }
     }
     

@@ -40,9 +40,9 @@ public class Lagu {
 
 
     public void tampilkanInfo(){
-        System.out.println("ID Lagu : "+ idLagu);
-        System.out.println("Judul   : "+ judul);
-        System.out.println("Artis   : "+ artis);
+        System.out.println("ID Lagu : "+idLagu);
+        System.out.println("Judul   : "+judul);
+        System.out.println("Artis   : "+artis);
     }    
     
 }

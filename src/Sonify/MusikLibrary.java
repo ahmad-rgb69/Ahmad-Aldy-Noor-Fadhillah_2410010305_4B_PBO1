@@ -8,7 +8,7 @@ public class MusikLibrary {
     
     public MusikLibrary(){
         playlist = new LaguDetail[14];
-        
+        //porter robinson
         playlist[0] = new LaguDetail("PRTR-01A", "Divinity", "Porter Robinson", "world", "Porter Robinson/world/Divinity.mp3");
         playlist[1] = new LaguDetail("PRTR-02A", "Fellow Feeling", "Porter Robinson", "world", "Porter Robinson/world/Fellow Feeling.mp3");
         playlist[2] = new LaguDetail("PRTR-03A", "Flicker", "Porter Robinson", "world", "Porter Robinson/world/Flicker.mp3");
@@ -18,7 +18,7 @@ public class MusikLibrary {
         playlist[6] = new LaguDetail("PRTR-07A", "Sad Machine", "Porter Robinson", "world", "Porter Robinson/world/Sad Machine.mp3");
         playlist[7] = new LaguDetail("PRTR-08A", "Sea Of Voices", "Porter Robinson", "world", "Porter Robinson/world/Sea Of Voices.mp3");
         playlist[8] = new LaguDetail("PRTR-09A", "Years Of War", "Porter Robinson", "world", "Porter Robinson/world/Years Of War.mp3");
-       
+       //vally.exe
         playlist[9] = new LaguDetail("VLLY-01S", "Hopes, Dreams, Wings", "Vally.exe", "Hopes, Dreams, Wings", "vally/Hopes, Dreams, Wings.mp3");
         playlist[10] = new LaguDetail("VLLY-02S", "oyasumination", "Vally.exe", "Single - Cover", "vally/oyasumination.mp3");
         playlist[11] = new LaguDetail("VLLY-03S", "Signal", "Vally.exe", "Single - Cover", "vally/Signal.mp3");
